@@ -97,3 +97,25 @@ The application uses SQLite for local development. SQLAlchemy manages database o
 ## Project Status
 
 Core CRUD operations, employee search, and automated tests have been implemented and tested.
+## Project Outputs
+
+### 1. Swagger API Documentation
+![Swagger UI](outputs/swagger-ui.png)
+
+### 2. Create Employee
+![Create Employee](outputs/create-employee.png)
+
+### 3. Retrieve All Employees
+![Get Employees](outputs/get-employees.png)
+
+### 4. Update Employee
+![Update Employee](outputs/update-employee.png)
+
+### 5. Search Employee by Department
+![Search Employee](outputs/search-employee.png)
+
+### 6. Delete Employee
+![Delete Employee](outputs/delete-employee.png)
+
+### 7. Automated Testing Results
+![Pytest Results](outputs/pytest-results.png)
